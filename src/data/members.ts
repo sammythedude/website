@@ -185,6 +185,7 @@ export const MEMBERS = {
     affiliation: 'KAIST',
     startYear: 2025,
     startSeason: 'Winter',
+    isAlumni: true,
   },
   yukaihung: {
     firstName: 'Yu-Kai',
